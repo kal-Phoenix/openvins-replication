@@ -1,0 +1,6 @@
+{
+  "name": "ros2-humble",
+  "image": "osrf/ros:humble-desktop",
+  "postCreateCommand": "apt-get update && apt-get install -y python3-colcon-common-extensions python3-rosdep git tmux && rosdep init || true && rosdep update",
+  "remoteUser": "root"
+}
